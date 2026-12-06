@@ -2,6 +2,12 @@ PROGETTI_MDB\\MSYS · Access · stato al 14/11/2026
 
 # Master Plan MSys
 
+**Livello superiore (top down)**: [Master plan generale MSYS](../../../MSys_AA_PROJECT_E_MASTER_PLAN/MASTER_PLAN/MSYS_00_MASTER_PLAN.html) - regole valide per tutti i microprogetti · [Struttura delle cartelle e collegamenti](../../../MSys_AA_PROJECT_E_MASTER_PLAN/MASTER_PLAN/MSYS_05_STRUTTURA_E_COLLEGAMENTI.html) · [Aggiornamenti](../../../MSys_AA_PROJECT_E_MASTER_PLAN/MASTER_PLAN/MSYS_00_MASTER_PLAN.html#12-aggiornamenti-per-anno-e-data)
+
+**Promemoria R6 - Documentazione e navigazione**: il master plan generale da' la vista dall'alto e la macro struttura, questo master plan il dettaglio e la micro struttura del microprogetto (menu MSYS a sinistra > microprogetto > Struttura della cartella); ogni spiegazione sta in un solo posto, altrove solo il link. [Istruzioni e spiegazione](../../../MSys_AA_PROJECT_E_MASTER_PLAN/MASTER_PLAN/MSYS_00_MASTER_PLAN.html#r6-documentazione-di-ogni-microprogetto)
+
+**Promemoria R8 - Servizi tra microprogetti**: per usare dati, classi o form di un altro microprogetto non si copia niente: dati collegati, classi TB12, oppure si apre il proprietario come programma separato con un parametro (es. navigare con TB99 dentro DF13); guida per il cliente e per il proprietario e catalogo dei servizi. [Istruzioni e spiegazione](../../../MSys_AA_PROJECT_E_MASTER_PLAN/MASTER_PLAN/MSYS_00_MASTER_PLAN.html#01d-servizi-tra-microprogetti-come-si-offrono-e-come-si-usano)
+
 Una Form MASTER che carica nelle sue 12 pagine le sottoform dichiarate in due tabelle: i **progetti** e le **pagine**. Ogni mini-progetto vive nella sua cartella con dati e oggetti separati; il MASTER collega i dati e importa gli oggetti. Questa pagina fissa il quadro d'insieme, le definizioni e la grammatica dei nomi.
 
 Basato sull'inventario in sola lettura di oltre 70 database in `PROGETTI_MDB\MSYS` (albero nuovo) e `PROGETTI_MDB\MSYS_OGGETTI\MSYS\MDB` (albero attuale). Le etichette come `#18.06` rimandano alle sezioni e ai paragrafi del codice della Form MASTER.
